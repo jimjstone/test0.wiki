@@ -1,0 +1,1 @@
+Editing t1 like media wiki syntax works : )
