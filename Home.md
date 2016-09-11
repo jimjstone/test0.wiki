@@ -5,3 +5,4 @@ git notes
 * edit/commit
 * create/review pull request 
 * merge 
+* cleanup/delete branch 
